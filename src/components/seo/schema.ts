@@ -26,9 +26,9 @@ export function localBusinessSchema() {
     '@type': 'LocalBusiness',
     '@id': `${SITE_URL}/#business`,
     name: site.name,
-    image: `${SITE_URL}/public/img/slider/slider1.jpg`,
+    image: `${SITE_URL}/images/hero-bedroom.jpg`,
     url: SITE_URL,
-    telephone: site.phoneDisplay,
+    telephone: site.phones.map((p) => p.display),
     email: site.email,
     address: {
       '@type': 'PostalAddress',

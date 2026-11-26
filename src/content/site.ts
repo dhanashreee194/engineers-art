@@ -9,9 +9,21 @@ export function assetUrl(path: string): string {
 
 export const site = {
   name: 'Artistic Engineers',
-  tagline: 'Expanding The Space To Perform',
+  tagline: 'We Create Smart Interiors for Smart People.',
+  promise: 'Beautiful Designs. Smart Functionality. Maximum Space Utilization.',
+  descriptor: 'Smart Furniture & Interior Solutions',
+  expertise: [
+    'Smart & Space-Saving Furniture',
+    'Interior Design & Execution',
+    'Exterior Solutions',
+    'Home & Office Renovation',
+  ],
   phoneDisplay: '+91-87665 26860',
   phoneTel: '+918766526860',
+  phones: [
+    { display: '+91 96075 59329', tel: '+919607559329' },
+    { display: '+91 87665 26860', tel: '+918766526860' },
+  ],
   email: 'sales@artisticengineers.in',
   whatsapp: '918766526860',
   address:

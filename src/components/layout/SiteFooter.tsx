@@ -3,16 +3,16 @@ import { Container } from '@/components/ui/Container'
 import { site } from '@/content/site'
 
 const company = [
-  { to: '/about', label: 'About' },
-  { to: '/quality', label: 'Quality' },
-  { to: '/projects', label: 'Projects' },
+  { to: '/about', label: 'About Us' },
+  { to: '/why-choose-us', label: 'Why Choose Us' },
+  { to: '/projects', label: 'Our Projects' },
 ]
 
 const solutions = [
-  { to: '/capabilities', label: 'Capabilities' },
-  { to: '/products', label: 'Products' },
-  { to: '/industries', label: 'Industries' },
-  { to: '/products/custom', label: 'Custom engineering' },
+  { to: '/products', label: 'Smart Furniture' },
+  { to: '/services', label: 'Interior Solutions' },
+  { to: '/services', label: 'Exterior Solutions' },
+  { to: '/services', label: 'Renovation' },
 ]
 
 const support = [
@@ -35,8 +35,7 @@ export function SiteFooter() {
             decoding="async"
           />
           <p className="text-sm leading-relaxed text-on-maroon/75">
-            Precision metal engineering and smart space systems from {site.city}.{' '}
-            {site.tagline}.
+            {site.descriptor} from {site.city}. {site.tagline}
           </p>
         </div>
 
@@ -48,11 +47,13 @@ export function SiteFooter() {
           </p>
           <ul className="space-y-2 text-sm text-on-maroon/80">
             <li>{site.address}</li>
-            <li>
-              <a className="hover:text-on-maroon" href={`tel:${site.phoneTel}`}>
-                {site.phoneDisplay}
-              </a>
-            </li>
+            {site.phones.map((phone) => (
+              <li key={phone.tel}>
+                <a className="hover:text-on-maroon" href={`tel:${phone.tel}`}>
+                  {phone.display}
+                </a>
+              </li>
+            ))}
             <li>
               <a className="hover:text-on-maroon" href={`mailto:${site.email}`}>
                 {site.email}
@@ -102,7 +103,7 @@ function FooterCol({
       </p>
       <ul className="space-y-2">
         {links.map((link) => (
-          <li key={link.to}>
+          <li key={link.label}>
             <Link
               to={link.to}
               className="text-sm text-on-maroon/80 hover:text-on-maroon"

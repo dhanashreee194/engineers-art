@@ -3,17 +3,17 @@ import { usePrefersReducedMotion } from '@/hooks/usePrefersReducedMotion'
 import { cn } from '@/lib/cn'
 
 const items = [
-  'Bedrooms',
-  'Living rooms',
-  'Wardrobes',
-  'Modular kitchens',
-  'Work nooks',
-  'Metal fittings',
-  'Custom joinery',
-  'Smart storage',
+  'Smart Furniture',
+  'Space-Saving Designs',
+  'Folding Furniture',
+  'Hidden Storage',
+  'Interior Solutions',
+  'Modular Kitchens',
+  'Exterior Solutions',
+  'Home & Office Renovation',
 ]
 
-/** Endless material/room ticker — interior studio signature */
+/** Endless expertise ticker */
 export function RoomTicker({ className }: { className?: string }) {
   const reduced = usePrefersReducedMotion()
   const row = [...items, ...items]

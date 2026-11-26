@@ -8,38 +8,9 @@ import {
 } from 'framer-motion'
 import { Link } from '@/components/ui/Link'
 import { usePrefersReducedMotion } from '@/hooks/usePrefersReducedMotion'
-import { media } from '@/content/site'
+import { whatWeDo } from '@/content/home'
 
-const panels = [
-  {
-    title: 'Bedrooms',
-    body: 'Calm suites with fitted storage and refined metal detailing.',
-    image: media.bedroom,
-    href: '/products/interior',
-    code: '01',
-  },
-  {
-    title: 'Living rooms',
-    body: 'Space-saving systems engineered for everyday living.',
-    image: media.living,
-    href: '/products/interior',
-    code: '02',
-  },
-  {
-    title: 'Smart interiors',
-    body: 'Modular furniture for compact modern homes.',
-    image: media.interior,
-    href: '/products/interior',
-    code: '03',
-  },
-  {
-    title: 'Custom spaces',
-    body: 'Site-specific layouts when a catalog SKU is not enough.',
-    image: media.about,
-    href: '/products/custom',
-    code: '04',
-  },
-] as const
+const panels = whatWeDo.items
 
 function SpaceCard({
   panel,
@@ -115,13 +86,13 @@ export function HorizontalSpaces() {
       >
         <div className="container-ae">
           <p className="text-xs font-medium uppercase tracking-[0.14em] text-steel">
-            Spaces
+            {whatWeDo.eyebrow}
           </p>
           <h2
             id="spaces-heading"
             className="mt-3 font-display text-h2 font-semibold text-ink"
           >
-            Designed for how you live
+            {whatWeDo.title}
           </h2>
           <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {panels.map((panel) => (
@@ -161,13 +132,13 @@ export function HorizontalSpaces() {
           <div className="flex items-end justify-between gap-6">
             <div>
               <p className="text-xs font-medium uppercase tracking-[0.14em] text-steel">
-                Spaces · Blueprint scroll
+                {whatWeDo.eyebrow}
               </p>
               <h2
                 id="spaces-heading"
                 className="mt-3 max-w-2xl font-display text-h2 font-semibold text-ink"
               >
-                Designed for how you live
+                {whatWeDo.title}
               </h2>
             </div>
             <p className="hidden text-xs uppercase tracking-[0.16em] text-steel md:block">

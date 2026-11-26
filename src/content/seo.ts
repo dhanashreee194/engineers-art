@@ -11,71 +11,53 @@ export type PageSeo = {
 
 export const defaultOgImage = `${SITE_URL}/images/hero-bedroom.jpg`
 
+/**
+ * Per-page SEO. Keywords follow the brief: Smart Furniture Manufacturer in Nashik,
+ * Space Saving Furniture in Nashik, Folding Furniture, Multipurpose Furniture,
+ * Interior Designer in Nashik, Home Interior Solutions Nashik, Modular Kitchen Nashik,
+ * Home Renovation Nashik, Customized Furniture Nashik.
+ */
 export const pageSeo: Record<string, PageSeo> = {
   '/': {
-    title: 'Artistic Engineers | Precision Metal Engineering & Smart Space Systems',
+    title: 'Smart Furniture Manufacturer in Nashik | Artistic Engineers',
     description:
-      'Nashik-based manufacturer of smart furniture systems, metal fabrication, laser cutting, and custom engineering. Request a quote from Artistic Engineers.',
+      'Artistic Engineers creates smart interiors for smart people — space-saving and folding furniture, interior design, exterior solutions and home renovation in Nashik. Get a free consultation.',
     path: '/',
   },
   '/about': {
-    title: 'About Artistic Engineers | Engineering Smart Spaces Since 2018',
+    title: 'About Us | Smart Furniture & Interior Solutions, Nashik',
     description:
-      'Learn about Artistic Engineers — precision metal engineering and smart space systems from Nashik. Mission: Expanding The Space To Perform.',
+      'Artistic Engineers is a Nashik-based smart furniture and interior solutions company combining creative design, practical engineering and functional furniture.',
     path: '/about',
   },
-  '/capabilities': {
-    title: 'Capabilities | Fabrication, Laser Cutting & Custom Engineering',
-    description:
-      'Explore Artistic Engineers capabilities: metal fabrication, laser cutting, smart furniture systems, custom engineering, and installation support.',
-    path: '/capabilities',
-  },
   '/products': {
-    title: 'Products | Interior Systems, Exterior Fabrication & Custom',
+    title: 'Smart Furniture Collection | Space Saving Furniture in Nashik',
     description:
-      'Browse engineered interior systems, exterior fabrication products, and custom engineering solutions from Artistic Engineers.',
+      'Explore folding, multifunctional and space-saving furniture with hidden storage — study tables, centre-cum-dining tables, wall desks and more from Artistic Engineers, Nashik.',
     path: '/products',
   },
-  '/products/interior': {
-    title: 'Interior Systems | Smart Furniture by Artistic Engineers',
+  '/services': {
+    title: 'Interior Designer in Nashik | Interior, Exterior & Renovation',
     description:
-      'Space-saving metal furniture and interior systems engineered for durability, fit, and finish.',
-    path: '/products/interior',
-  },
-  '/products/exterior': {
-    title: 'Exterior & Fabrication | Doors, Shades & Laser Cutting',
-    description:
-      'Safety doors, laser cutting, shades, and fabricated exterior systems from Artistic Engineers, Nashik.',
-    path: '/products/exterior',
-  },
-  '/products/custom': {
-    title: 'Custom Engineering | Site-Specific Metal Solutions',
-    description:
-      'Request custom engineering for sizes, finishes, and fabricated systems tailored to your site.',
-    path: '/products/custom',
+      'Home interior solutions in Nashik: living rooms, modular kitchens, wardrobes, TV units, office interiors, exterior solutions and home renovation by Artistic Engineers.',
+    path: '/services',
   },
   '/projects': {
-    title: 'Projects | Delivered Work by Artistic Engineers',
+    title: 'Our Projects | Interiors, Kitchens & Renovation in Nashik',
     description:
-      'See representative projects across interior systems and exterior fabrication delivered by Artistic Engineers.',
+      'Real spaces, real transformations. Explore completed home interiors, modular kitchens, wardrobes, office interiors and renovation projects by Artistic Engineers.',
     path: '/projects',
   },
-  '/quality': {
-    title: 'Quality & Infrastructure | Engineering Discipline',
+  '/why-choose-us': {
+    title: 'Why Choose Us | Smart, Customized Furniture & Interiors',
     description:
-      'How Artistic Engineers approaches materials, inspection, and infrastructure for durable manufactured outcomes.',
-    path: '/quality',
-  },
-  '/industries': {
-    title: 'Industries | Residential, Office, Hospitality & More',
-    description:
-      'Sector solutions for residential, office, hospitality, institutional, commercial, and custom OEM needs.',
-    path: '/industries',
+      'Smart space utilization, multifunctional furniture, hidden storage and customized solutions — see why customers choose Artistic Engineers in Nashik.',
+    path: '/why-choose-us',
   },
   '/contact': {
-    title: 'Contact & Request a Quote | Artistic Engineers Nashik',
+    title: 'Contact Us | Free Consultation, Nashik | Artistic Engineers',
     description:
-      'Request a quote or talk to engineering. Call, WhatsApp, or visit Artistic Engineers in Panchavati, Nashik.',
+      'Get in touch for smart furniture, interiors, exterior solutions or home renovation in Nashik. Call, WhatsApp or send an enquiry to Artistic Engineers.',
     path: '/contact',
   },
   '/privacy-policy': {
@@ -99,37 +81,13 @@ export const pageSeo: Record<string, PageSeo> = {
 export function resolvePageSeo(pathname: string): PageSeo {
   if (pageSeo[pathname]) return pageSeo[pathname]
 
-  if (pathname.startsWith('/capabilities/')) {
-    return {
-      title: 'Capability | Artistic Engineers',
-      description:
-        'Capability detail from Artistic Engineers — fabrication, laser cutting, smart systems, and custom engineering.',
-      path: pathname,
-    }
-  }
   if (pathname.startsWith('/products/')) {
     return {
-      title: 'Product | Artistic Engineers',
+      title: 'Smart Furniture Product | Artistic Engineers, Nashik',
       description:
-        'Engineered product detail from Artistic Engineers. Enquire for sizes, finishes, and customization.',
+        'Smart, space-saving furniture from Artistic Engineers. Enquire for price, sizes, finish and colour options.',
       path: pathname,
       type: 'product',
-    }
-  }
-  if (pathname.startsWith('/projects/')) {
-    return {
-      title: 'Project | Artistic Engineers',
-      description:
-        'Project case from Artistic Engineers covering challenge, solution, and outcome.',
-      path: pathname,
-    }
-  }
-  if (pathname.startsWith('/industries/')) {
-    return {
-      title: 'Industry | Artistic Engineers',
-      description:
-        'Industry-focused solutions from Artistic Engineers for your operating environment.',
-      path: pathname,
     }
   }
 

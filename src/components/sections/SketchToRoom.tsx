@@ -726,6 +726,14 @@ export function SketchToRoom() {
       >
         {site.tagline}
       </p>
+      <p
+        className={cn(
+          'mt-2 hidden max-w-md text-xs leading-relaxed md:block',
+          sliderMode ? 'text-on-maroon/75' : 'text-steel',
+        )}
+      >
+        {site.descriptor} — {site.expertise.join(' · ')}
+      </p>
       <div className="mt-4 flex flex-wrap items-center justify-center gap-3">
         <Magnetic>
           <ButtonLink to={primaryCta.href}>{primaryCta.label}</ButtonLink>
@@ -749,7 +757,7 @@ export function SketchToRoom() {
 
   return (
     <section
-      aria-label={`${site.name} — sketch to finished interiors`}
+      aria-label={`${site.name} — smart interiors for smart people`}
       className={cn(
         'relative flex min-h-dvh flex-col overflow-hidden pt-[4.5rem] md:pt-20',
         sliderMode ? 'bg-ink' : 'bg-page',

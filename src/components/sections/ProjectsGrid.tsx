@@ -8,7 +8,6 @@ import {
   useTransform,
 } from 'framer-motion'
 import { ButtonLink } from '@/components/ui/ButtonLink'
-import { Badge } from '@/components/ui/Badge'
 import { Heading } from '@/components/ui/Heading'
 import { Section } from '@/components/ui/Section'
 import { Text } from '@/components/ui/Text'
@@ -41,7 +40,7 @@ function ProjectCard({
     <StaggerItem>
       <Link
         ref={ref}
-        to={`/projects/${project.slug}`}
+        to="/projects"
         className="group block focus-visible:outline-focus"
       >
         <motion.div
@@ -57,20 +56,18 @@ function ProjectCard({
         >
           <motion.img
             src={project.image}
-            alt={`${project.title} — ${project.outcome}`}
+            alt={project.title}
             className="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:brightness-110"
             style={reduced ? undefined : { y, scale }}
             loading="lazy"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-ink/70 via-transparent to-transparent opacity-80" />
           <div className="absolute inset-x-0 bottom-0 p-5 text-on-maroon">
-            <Badge tone="inverse">{project.sector}</Badge>
-            <h3 className="mt-3 font-display text-xl font-semibold tracking-tight md:text-2xl">
+            <h3 className="font-display text-xl font-semibold tracking-tight md:text-2xl">
               {project.title}
             </h3>
-            <p className="mt-1 text-sm text-on-maroon/85">{project.outcome}</p>
-            <span className="mt-4 inline-block text-xs font-medium uppercase tracking-[0.14em] text-on-maroon/70 transition group-hover:tracking-[0.2em]">
-              View project →
+            <span className="mt-3 inline-block text-xs font-medium uppercase tracking-[0.14em] text-on-maroon/70 transition group-hover:tracking-[0.2em]">
+              View projects →
             </span>
           </div>
         </motion.div>

@@ -7,6 +7,7 @@ import { QuoteForm } from '@/components/forms/QuoteForm'
 import { FadeIn } from '@/components/motion/Reveal'
 import { JsonLd } from '@/components/seo/JsonLd'
 import { faqSchema } from '@/components/seo/schema'
+import { contactPage } from '@/content/pages'
 import { site } from '@/content/site'
 import { useSearchParams } from 'react-router-dom'
 import type { QuoteFormValues } from '@/lib/schemas/quote'
@@ -20,44 +21,30 @@ const intents: QuoteFormValues['intent'][] = [
   'other',
 ]
 
-const faqs = [
-  {
-    title: 'What information helps you quote faster?',
-    content:
-      'Product or capability needed, approximate sizes, quantity, finish preferences, location, and timeline.',
-  },
-  {
-    title: 'Do you customize beyond the catalog?',
-    content:
-      'Yes. Custom engineering is a core capability — share drawings or site constraints.',
-  },
-  {
-    title: 'Can we visit?',
-    content:
-      'Yes. Contact us to schedule a discussion at our Nashik location.',
-  },
-]
+const faqs = contactPage.faqs.map((f) => ({ ...f }))
 
 export function ContactPage() {
   const [params] = useSearchParams()
   const raw = params.get('intent')
   const defaultIntent = intents.includes(raw as QuoteFormValues['intent'])
     ? (raw as QuoteFormValues['intent'])
-    : 'quote'
+    : 'enquiry'
 
   return (
     <>
       <JsonLd data={faqSchema(faqs)} />
-      <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'Contact' }]} />
+      <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'Contact Us' }]} />
 
       <Section tone="navy" className="blueprint-grid">
         <FadeIn className="max-w-3xl">
-          <Heading level={1} inverse eyebrow="Contact">
-            Request a quote / Talk to engineering
+          <Heading level={1} inverse eyebrow="Contact us">
+            {contactPage.hero.title}
           </Heading>
+          <Text variant="inverse" className="mt-3 text-subhead font-medium">
+            {contactPage.hero.subtitle}
+          </Text>
           <Text variant="inverse" className="mt-4">
-            Tell us about your project. We respond from {site.city} via phone,
-            email, or WhatsApp.
+            {contactPage.hero.description}
           </Text>
         </FadeIn>
       </Section>
@@ -65,40 +52,70 @@ export function ContactPage() {
       <Section>
         <div className="grid gap-10 lg:grid-cols-2">
           <div>
-            <Heading level={2}>Send an enquiry</Heading>
+            <Heading level={2}>{contactPage.form.title}</Heading>
+            <Text className="mt-3">{contactPage.form.description}</Text>
             <div className="mt-6">
               <QuoteForm defaultIntent={defaultIntent} />
             </div>
           </div>
           <div className="space-y-6 rounded-md border border-border bg-muted p-6">
-            <Heading level={3}>Direct channels</Heading>
+            <div>
+              <p className="font-display text-xl font-semibold text-primary">
+                {contactPage.card.name}
+              </p>
+              <p className="mt-1 text-sm text-secondary">
+                {contactPage.card.services}
+              </p>
+            </div>
             <ul className="space-y-4 text-body text-secondary">
               <li>
-                <a
-                  className="font-medium text-navy-950 hover:underline"
-                  href={`tel:${site.phoneTel}`}
-                >
-                  {site.phoneDisplay}
-                </a>
+                <span className="block text-xs font-medium uppercase tracking-[0.14em] text-subtle">
+                  Location
+                </span>
+                {contactPage.card.location}
+                <span className="mt-1 block text-sm">{site.address}</span>
               </li>
+              {site.phones.map((phone) => (
+                <li key={phone.tel}>
+                  <span className="block text-xs font-medium uppercase tracking-[0.14em] text-subtle">
+                    Phone
+                  </span>
+                  <a
+                    className="font-medium text-primary hover:underline"
+                    href={`tel:${phone.tel}`}
+                  >
+                    {phone.display}
+                  </a>
+                </li>
+              ))}
               <li>
+                <span className="block text-xs font-medium uppercase tracking-[0.14em] text-subtle">
+                  Email
+                </span>
                 <a
-                  className="font-medium text-navy-950 hover:underline"
+                  className="font-medium text-primary hover:underline"
                   href={`mailto:${site.email}`}
                 >
                   {site.email}
                 </a>
               </li>
-              <li>{site.address}</li>
             </ul>
-            <a
-              href={`https://wa.me/${site.whatsapp}?text=${encodeURIComponent('Hi Artistic Engineers, I would like to enquire.')}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex h-11 items-center justify-center rounded-md bg-action px-5 text-body font-medium text-on-action hover:bg-action-hover focus-visible:outline-focus"
-            >
-              Chat on WhatsApp
-            </a>
+            <div className="flex flex-wrap gap-3">
+              <a
+                href={`https://wa.me/${site.whatsapp}?text=${encodeURIComponent('Hi Artistic Engineers, I would like to enquire about smart furniture / interiors.')}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex h-11 items-center justify-center rounded-md bg-action px-5 text-body font-medium text-on-action hover:bg-action-hover focus-visible:outline-focus"
+              >
+                Chat on WhatsApp
+              </a>
+              <a
+                href={`tel:${site.phones[0].tel}`}
+                className="inline-flex h-11 items-center justify-center rounded-md border border-border px-5 text-body font-medium text-ink hover:bg-white focus-visible:outline-focus"
+              >
+                Call Now
+              </a>
+            </div>
           </div>
         </div>
       </Section>

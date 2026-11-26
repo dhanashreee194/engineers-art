@@ -1,8 +1,10 @@
 import { MessageCircle } from 'lucide-react'
 
+import { site } from '@/content/site'
+
 const WHATSAPP_URL =
-  'https://wa.me/918766526860?text=' +
-  encodeURIComponent('Hi Artistic Engineers, I would like to enquire about your products/services.')
+  `https://wa.me/${site.whatsapp}?text=` +
+  encodeURIComponent('Hi Artistic Engineers, I would like to enquire about smart furniture / interiors.')
 
 export function WhatsAppFab() {
   return (

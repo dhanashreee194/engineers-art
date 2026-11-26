@@ -1,112 +1,170 @@
-import { assetUrl, site } from '@/content/site'
+import { media, site } from '@/content/site'
 
 export const aboutPage = {
   hero: {
-    title: 'Engineering smart spaces from Nashik',
-    description: site.tagline,
+    title: 'About ARTISTIC ENGINEERS',
+    description: 'Engineering Smart Spaces. Creating Better Living.',
   },
   story: {
     title: 'Our story',
     body: [
-      `Artistic Engineers was established in February ${site.established}. We manufacture and trade smart furniture and metal systems with a focus on high quality, space saving, easy handling, and durability.`,
-      'Our range includes wall-mounted metal shoe racks, multipurpose smart tables, portable office tables, fabricated safety doors, laser-cut metalwork, residential and commercial shades, and custom engineered solutions.',
+      'ARTISTIC ENGINEERS is a Nashik-based Smart Furniture and Interior Solutions company specializing in innovative space-saving furniture, interior design, exterior solutions and renovation.',
+      'We believe that every space has greater potential when designed intelligently.',
+      'Our approach combines creative design, practical engineering and functional furniture solutions to transform ordinary spaces into beautiful, organized and efficient environments.',
+      'From a single smart furniture product to complete interior transformations, we focus on delivering solutions that add real value to everyday living.',
     ],
   },
   vision: {
-    title: 'Vision',
-    body: 'To be a trusted Indian leader in smart, space-saving, and effort-saving engineered systems — remembered for precision, reliability, and thoughtful design.',
+    title: 'Our Vision',
+    body: "To become India's Premier Smart Furniture Powerhouse by 12th October 2040.",
   },
   mission: {
-    title: 'Mission',
-    body: `"${site.tagline}" — by delivering quality products and adopting practical technologies that meet the demands of modern homes, workplaces, and institutions.`,
+    title: 'Our Mission',
+    body: 'To create innovative, functional and accessible furniture solutions that maximize space utilization and improve the quality of everyday living.',
+  },
+  philosophy: {
+    title: 'Our Philosophy',
+    body: 'Beautiful Designs. Smart Functionality. Maximum Utility.',
   },
   values: [
-    { title: 'Precision', body: 'Clean detailing and disciplined fabrication.' },
-    { title: 'Durability', body: 'Systems built for daily, long-term use.' },
-    { title: 'Customization', body: 'Adapted to site constraints and user needs.' },
-    { title: 'Service', body: 'Clear communication from enquiry to support.' },
+    { title: 'Innovation' },
+    { title: 'Quality' },
+    { title: 'Customer Satisfaction' },
+    { title: 'Commitment' },
+    { title: 'Transparency' },
+    { title: 'Continuous Improvement' },
   ],
-} as const
-
-export const capabilitiesPage = {
-  hero: {
-    title: 'Engineering. Fabrication. Delivery.',
-    description:
-      'Five capability pillars that turn site needs into manufactured outcomes.',
-  },
+  image: media.about,
 } as const
 
 export const productsPage = {
   hero: {
-    title: 'Engineered products for interior and exterior spaces',
+    title: 'Explore Our Smart Furniture Collection',
+    subtitle: 'More Utility. Less Space. Smarter Living.',
     description:
-      'Browse interior systems, exterior fabrication, or start a custom enquiry.',
+      'Discover innovative furniture designed to make your spaces more functional, organized and beautiful. Our collection features space-saving, folding and multifunctional furniture solutions with intelligent storage options. Every product is thoughtfully designed to offer maximum utility without compromising on style.',
   },
-  categories: [
-    {
-      title: 'Interior systems',
-      href: '/products/interior',
-      body: 'Smart, space-saving furniture engineered in metal and hybrid constructions.',
-      image: assetUrl('images/space-living.jpg'),
-    },
-    {
-      title: 'Exterior & fabrication',
-      href: '/products/exterior',
-      body: 'Safety doors, laser cutting, shades, and fabricated exterior systems.',
-      image: assetUrl('images/space-office.jpg'),
-    },
-    {
-      title: 'Custom engineering',
-      href: '/products/custom',
-      body: 'When the catalog is not enough — we engineer to your brief.',
-      image: assetUrl('images/hero-living.jpg'),
-    },
-  ],
-}
-
-export const interiorProducts = [
-  { slug: 'metal-shoerack', name: 'Metal Shoerack', image: 'https://www.artisticengineers.in/public/img/products/metal-shoerack.jpg' },
-  { slug: 'clothes-dryer', name: 'Clothes Dryer', image: 'https://www.artisticengineers.in/public/img/products/clothes-dryer.jpg' },
-  { slug: 'sitting-cube', name: '5-in-1 Sitting Cube', image: 'https://www.artisticengineers.in/public/img/products/sitting-cube.jpg' },
-  { slug: 'regular-tables', name: 'Regular Tables', image: 'https://www.artisticengineers.in/public/img/products/regular-tables.jpg' },
-  { slug: 'trolly-sofa', name: 'Trolly Sofa', image: 'https://www.artisticengineers.in/public/img/products/trolly-sofa.png' },
-  { slug: 'metal-sofa', name: 'Metal Sofa', image: 'https://www.artisticengineers.in/public/img/products/metal-sofa.jpg' },
-  { slug: 'sofa-cum-bed', name: 'Sofa-cum-bed', image: 'https://www.artisticengineers.in/public/img/products/sofa-cum-bed-1.png' },
-] as const
-
-export const exteriorProducts = [
-  { slug: 'laser-cutting', name: 'Laser Cutting', image: 'https://www.artisticengineers.in/public/img/banner/2_2.jpg' },
-  { slug: 'ms-safety-door', name: 'MS Fabricated Safety Door', image: 'https://www.artisticengineers.in/public/img/banner/2_2.jpg' },
-  { slug: 'gi-french-door', name: 'Galvanized GI Sheet French Door', image: 'https://www.artisticengineers.in/public/img/banner/2_2.jpg' },
-  { slug: 'polycarbonate-shade', name: 'Polycarbonate Sheet Shade', image: 'https://www.artisticengineers.in/public/img/banner/2_2.jpg' },
-  { slug: 'metal-sheet-shade', name: 'Metal Sheet Shade', image: 'https://www.artisticengineers.in/public/img/banner/2_2.jpg' },
-  { slug: 'commercial-shade', name: 'Commercial Shade', image: 'https://www.artisticengineers.in/public/img/banner/2_2.jpg' },
-] as const
-
-export const qualityPage = {
-  hero: {
-    title: 'Quality as an engineering discipline',
-    description:
-      'Standards, inspection rhythm, and infrastructure signals that protect fit, finish, and durability.',
-  },
-  standards: [
-    'Material selection matched to use-case and environment',
-    'Dimension and fit checks at critical stages',
-    'Finish review before dispatch',
-    'Clear communication on customization constraints',
-  ],
 } as const
 
-export const industriesPage = {
+export const servicesPage = {
   hero: {
-    title: 'Built for the spaces you operate',
-    description: 'Sector-focused solutions across living, working, hosting, and institutional environments.',
+    title: 'Our Services',
+    subtitle: 'Complete Solutions for Every Space.',
+    description:
+      'At ARTISTIC ENGINEERS, we offer thoughtfully designed solutions for residential and commercial spaces.',
+  },
+  items: [
+    {
+      title: 'Interior Solutions',
+      body: 'We design and execute beautiful, functional and personalized interiors that reflect your lifestyle and maximize the potential of your space.',
+      list: [
+        'Living Room Interiors',
+        'Bedroom Interiors',
+        'Modular Kitchen',
+        'Wardrobes',
+        'TV Units',
+        'Office Interiors',
+        'Customized Furniture',
+      ],
+      image: media.living,
+    },
+    {
+      title: 'Exterior Solutions',
+      body: "Enhance the appearance, functionality and overall appeal of your property's exterior with practical and aesthetically designed solutions.",
+      list: [],
+      image: media.exterior,
+    },
+    {
+      title: 'Renovation Solutions',
+      body: 'Give your existing space a fresh identity through intelligent planning, modern designs and functional upgrades. Our renovation solutions focus on improving usability, appearance and comfort.',
+      list: [],
+      image: media.interior,
+    },
+    {
+      title: 'Smart Furniture Solutions',
+      body: 'We design innovative folding, multifunctional and space-saving furniture that helps you make the most of every square foot.',
+      list: [],
+      image: media.bedroom,
+    },
+  ],
+  cta: {
+    title: "Let's Discuss Your Requirements and Create the Right Solution.",
+    label: 'Get Free Consultation',
+    href: '/contact?intent=enquiry',
   },
 } as const
 
 export const projectsPage = {
   hero: {
-    title: 'Delivered work, documented clearly',
-    description: 'Representative projects across interior systems and exterior fabrication.',
+    title: 'Our Projects',
+    subtitle: 'Real Spaces. Real Transformations.',
+    description:
+      'Every project reflects our commitment to intelligent design, quality workmanship and customer satisfaction. Explore our completed residential and commercial projects and discover how ARTISTIC ENGINEERS transforms spaces into functional and beautiful environments.',
   },
+  categories: [
+    { title: 'Complete Home Interiors', image: media.living },
+    { title: 'Modular Kitchens', image: media.plant },
+    { title: 'Living Room Designs', image: media.hero },
+    { title: 'Bedroom & Wardrobes', image: media.bedroom },
+    { title: 'Office Interiors', image: media.quality },
+    { title: 'Smart Furniture Installations', image: media.interior },
+    { title: 'Exterior Projects', image: media.exterior },
+    { title: 'Renovation Projects', image: media.workshop },
+  ],
+  detailsShown: [
+    'Project Name',
+    'Location',
+    'Type of Project',
+    'Before & After Photos',
+    'Completed Work Photos',
+    'Short Project Description',
+    'Video (if available)',
+  ],
+} as const
+
+export const whyChoosePage = {
+  hero: {
+    title: 'Why Choose ARTISTIC ENGINEERS?',
+    subtitle: 'More Than Furniture. We Create Intelligent Solutions.',
+  },
+  promise: {
+    title: 'Our Promise',
+    body: site.promise,
+  },
+} as const
+
+export const contactPage = {
+  hero: {
+    title: "Let's Connect",
+    subtitle: 'Your Dream Space Starts With a Conversation.',
+    description:
+      'Looking for smart furniture, beautiful interiors, exterior solutions or home renovation? We would love to understand your requirements and help you find the right solution.',
+  },
+  card: {
+    name: 'ARTISTIC ENGINEERS',
+    services: 'Interior | Exterior | Renovation | Smart Furniture',
+    location: 'Nashik, Maharashtra, India',
+  },
+  form: {
+    title: 'Get In Touch',
+    description:
+      'Have a project in mind? Share your details with us and our team will get in touch with you.',
+  },
+  faqs: [
+    {
+      title: 'What information helps you respond faster?',
+      content:
+        'The type of space, approximate size, your requirement (Interior / Exterior / Renovation / Smart Furniture), location and timeline.',
+    },
+    {
+      title: 'Do you customize solutions?',
+      content:
+        'Yes. We design customized solutions around your specific space and requirements.',
+    },
+    {
+      title: 'Can we visit?',
+      content:
+        'Yes. Contact us to schedule a discussion at our Nashik location.',
+    },
+  ],
 } as const

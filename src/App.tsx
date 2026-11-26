@@ -16,54 +16,20 @@ const ContactPage = lazy(() =>
 const AboutPage = lazy(() =>
   import('@/pages/AboutPage').then((m) => ({ default: m.AboutPage })),
 )
-const CapabilitiesPage = lazy(() =>
-  import('@/pages/CapabilitiesPage').then((m) => ({ default: m.CapabilitiesPage })),
-)
-const CapabilityDetailPage = lazy(() =>
-  import('@/pages/CapabilitiesPage').then((m) => ({
-    default: m.CapabilityDetailPage,
-  })),
-)
 const ProductsPage = lazy(() =>
   import('@/pages/ProductsPage').then((m) => ({ default: m.ProductsPage })),
 )
-const InteriorProductsPage = lazy(() =>
-  import('@/pages/ProductsPage').then((m) => ({
-    default: m.InteriorProductsPage,
-  })),
+const ProductDetailPage = lazy(() =>
+  import('@/pages/ProductsPage').then((m) => ({ default: m.ProductDetailPage })),
 )
-const ExteriorProductsPage = lazy(() =>
-  import('@/pages/ProductsPage').then((m) => ({
-    default: m.ExteriorProductsPage,
-  })),
-)
-const CustomProductsPage = lazy(() =>
-  import('@/pages/ProductsPage').then((m) => ({
-    default: m.CustomProductsPage,
-  })),
-)
-const ProductDetailInteriorRoute = lazy(
-  () => import('@/pages/routes/ProductDetailInteriorRoute'),
-)
-const ProductDetailExteriorRoute = lazy(
-  () => import('@/pages/routes/ProductDetailExteriorRoute'),
+const ServicesPage = lazy(() =>
+  import('@/pages/ServicesPage').then((m) => ({ default: m.ServicesPage })),
 )
 const ProjectsPage = lazy(() =>
   import('@/pages/ProjectsPage').then((m) => ({ default: m.ProjectsPage })),
 )
-const ProjectDetailPage = lazy(() =>
-  import('@/pages/ProjectsPage').then((m) => ({ default: m.ProjectDetailPage })),
-)
-const QualityPage = lazy(() =>
-  import('@/pages/QualityPage').then((m) => ({ default: m.QualityPage })),
-)
-const IndustriesPage = lazy(() =>
-  import('@/pages/IndustriesPage').then((m) => ({ default: m.IndustriesPage })),
-)
-const IndustryDetailPage = lazy(() =>
-  import('@/pages/IndustriesPage').then((m) => ({
-    default: m.IndustryDetailPage,
-  })),
+const WhyChooseUsPage = lazy(() =>
+  import('@/pages/WhyChooseUsPage').then((m) => ({ default: m.WhyChooseUsPage })),
 )
 const PrivacyPolicyPage = lazy(() => import('@/pages/routes/PrivacyPolicyPage'))
 const DisclaimerPage = lazy(() => import('@/pages/routes/DisclaimerPage'))
@@ -122,22 +88,6 @@ export default function App() {
                 }
               />
               <Route
-                path="/capabilities"
-                element={
-                  <Lazy>
-                    <CapabilitiesPage />
-                  </Lazy>
-                }
-              />
-              <Route
-                path="/capabilities/:slug"
-                element={
-                  <Lazy>
-                    <CapabilityDetailPage />
-                  </Lazy>
-                }
-              />
-              <Route
                 path="/products"
                 element={
                   <Lazy>
@@ -146,42 +96,18 @@ export default function App() {
                 }
               />
               <Route
-                path="/products/interior"
+                path="/products/:slug"
                 element={
                   <Lazy>
-                    <InteriorProductsPage />
+                    <ProductDetailPage />
                   </Lazy>
                 }
               />
               <Route
-                path="/products/exterior"
+                path="/services"
                 element={
                   <Lazy>
-                    <ExteriorProductsPage />
-                  </Lazy>
-                }
-              />
-              <Route
-                path="/products/custom"
-                element={
-                  <Lazy>
-                    <CustomProductsPage />
-                  </Lazy>
-                }
-              />
-              <Route
-                path="/products/interior/:slug"
-                element={
-                  <Lazy>
-                    <ProductDetailInteriorRoute />
-                  </Lazy>
-                }
-              />
-              <Route
-                path="/products/exterior/:slug"
-                element={
-                  <Lazy>
-                    <ProductDetailExteriorRoute />
+                    <ServicesPage />
                   </Lazy>
                 }
               />
@@ -194,34 +120,10 @@ export default function App() {
                 }
               />
               <Route
-                path="/projects/:slug"
+                path="/why-choose-us"
                 element={
                   <Lazy>
-                    <ProjectDetailPage />
-                  </Lazy>
-                }
-              />
-              <Route
-                path="/quality"
-                element={
-                  <Lazy>
-                    <QualityPage />
-                  </Lazy>
-                }
-              />
-              <Route
-                path="/industries"
-                element={
-                  <Lazy>
-                    <IndustriesPage />
-                  </Lazy>
-                }
-              />
-              <Route
-                path="/industries/:slug"
-                element={
-                  <Lazy>
-                    <IndustryDetailPage />
+                    <WhyChooseUsPage />
                   </Lazy>
                 }
               />
@@ -233,6 +135,16 @@ export default function App() {
                   </Lazy>
                 }
               />
+              {/* Legacy URLs from the previous positioning */}
+              <Route path="/capabilities" element={<Navigate to="/services" replace />} />
+              <Route path="/capabilities/:slug" element={<Navigate to="/services" replace />} />
+              <Route path="/industries" element={<Navigate to="/services" replace />} />
+              <Route path="/industries/:slug" element={<Navigate to="/services" replace />} />
+              <Route path="/quality" element={<Navigate to="/why-choose-us" replace />} />
+              <Route path="/projects/:slug" element={<Navigate to="/projects" replace />} />
+              <Route path="/products/interior" element={<Navigate to="/products" replace />} />
+              <Route path="/products/exterior" element={<Navigate to="/products" replace />} />
+              <Route path="/products/custom" element={<Navigate to="/products" replace />} />
               <Route
                 path="/privacy-policy"
                 element={

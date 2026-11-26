@@ -7,13 +7,12 @@ import { cn } from '@/lib/cn'
 import { site } from '@/content/site'
 
 const nav = [
-  { to: '/about', label: 'About' },
-  { to: '/capabilities', label: 'Capabilities' },
+  { to: '/about', label: 'About Us' },
   { to: '/products', label: 'Products' },
-  { to: '/projects', label: 'Projects' },
-  { to: '/quality', label: 'Quality' },
-  { to: '/industries', label: 'Industries' },
-  { to: '/contact', label: 'Contact' },
+  { to: '/services', label: 'Our Services' },
+  { to: '/projects', label: 'Our Projects' },
+  { to: '/why-choose-us', label: 'Why Choose Us' },
+  { to: '/contact', label: 'Contact Us' },
 ]
 
 export function SiteHeader() {
@@ -79,14 +78,14 @@ export function SiteHeader() {
 
         <div className="hidden items-center gap-2 md:flex">
           <a
-            href={`tel:${site.phoneTel}`}
+            href={`tel:${site.phones[0].tel}`}
             className="inline-flex h-11 items-center gap-2 rounded-md px-3 text-sm font-medium text-ink hover:bg-white focus-visible:outline-focus"
           >
             <Phone className="size-4" aria-hidden />
             Call
           </a>
-          <ButtonLink to="/contact?intent=quote" size="sm">
-            Request Quote
+          <ButtonLink to="/contact?intent=enquiry" size="sm">
+            Free Consultation
           </ButtonLink>
         </div>
 
@@ -119,11 +118,11 @@ export function SiteHeader() {
               </NavLink>
             ))}
             <ButtonLink
-              to="/contact?intent=quote"
+              to="/contact?intent=enquiry"
               className="mt-2"
               onClick={() => setOpen(false)}
             >
-              Request Quote
+              Get Free Consultation
             </ButtonLink>
           </Container>
         </div>

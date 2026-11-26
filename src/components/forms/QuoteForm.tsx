@@ -56,7 +56,7 @@ export function QuoteForm({
         <Select invalid={!!errors.intent} {...register('intent')}>
           <option value="quote">Quote</option>
           <option value="enquiry">Enquiry</option>
-          <option value="custom">Custom engineering</option>
+          <option value="custom">Customized solution</option>
           <option value="support">Support</option>
           <option value="suggestion">Suggestion</option>
           <option value="other">Other</option>
@@ -93,10 +93,10 @@ export function QuoteForm({
       <FormField id="category" label="Category" error={errors.category?.message}>
         <Select {...register('category')}>
           <option value="">Select…</option>
-          <option value="interior">Interior products</option>
-          <option value="exterior">Exterior / fabrication</option>
-          <option value="custom">Custom engineering</option>
-          <option value="service">Installation / service</option>
+          <option value="interior">Interior</option>
+          <option value="exterior">Exterior</option>
+          <option value="renovation">Renovation</option>
+          <option value="smart-furniture">Smart Furniture</option>
         </Select>
       </FormField>
 
