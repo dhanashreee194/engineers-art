@@ -1,17 +1,20 @@
 /**
- * Architect's studio (light) — non-CSS contexts (WebGL, canvas).
+ * Smart Interiors (white / black / gold) — non-CSS contexts (WebGL, canvas).
  * Keep in sync with `src/index.css` @theme primitives.
  */
 export const color = {
-  ink: '#141414',
-  wine: '#2A2926',
-  maroon: '#141414',
-  steel: '#5A5A55',
-  coolGrey: '#E2DFD8',
-  snow: '#F7F6F3',
+  ink: '#0B0B0B',
+  wine: '#1F1F1F',
+  maroon: '#0B0B0B',
+  steel: '#4A4A4A',
+  coolGrey: '#E6E4DF',
+  snow: '#FFFFFF',
   white: '#FFFFFF',
-  /** Paper label on accent fills */
-  onMaroon: '#F7F6F3',
+  /** Gold accent (decor) and deep gold (text on white) */
+  gold: '#C9A24A',
+  goldDeep: '#8C6A1F',
+  /** White label on black/gold fills */
+  onMaroon: '#FFFFFF',
   /** Technical drawing stroke on paper */
   wire: '#1E1E1E',
 } as const

@@ -1,8 +1,15 @@
 import { media, site } from '@/content/site'
 
 export const homeHero = {
-  eyebrow: site.name,
+  eyebrow: `${site.descriptor} · ${site.city}`,
   title: site.tagline,
+  promise: site.promise,
+  /**
+   * Hero video (10–15s interior walkthrough — folding furniture, hidden storage).
+   * Drop the file at public/videos/hero.mp4 and set this to assetUrl('videos/hero.mp4').
+   * Until then the poster image is shown.
+   */
+  video: null as string | null,
   description:
     'Transform your spaces with intelligent furniture, innovative space-saving solutions and beautiful interior designs. From smart furniture to complete interior, exterior and renovation solutions, we make every space more functional, beautiful and meaningful.',
   expertise: site.expertise,

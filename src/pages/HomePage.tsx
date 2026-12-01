@@ -1,21 +1,19 @@
 import {
+  BrandHero,
   ContactBand,
   FeaturedProducts,
   HorizontalSpaces,
   ProjectsGrid,
-  RoomTicker,
-  SketchToRoom,
   Speciality,
   Testimonials,
   TrustBar,
 } from '@/components/sections'
 
-/** Order follows the Website Content Brief: hero → highlights → what we do → speciality → products → projects → testimonials → CTA. */
+/** Order follows the Website Content Brief: hero → highlights → what we do → speciality → products → projects → why us → testimonials → CTA. */
 export function HomePage() {
   return (
     <>
-      <SketchToRoom />
-      <RoomTicker />
+      <BrandHero />
       <TrustBar />
       <HorizontalSpaces />
       <Speciality />

@@ -2,8 +2,7 @@ import type { ReactNode } from 'react'
 import { SkipLink } from '@/components/ui/SkipLink'
 import { SiteFooter } from '@/components/layout/SiteFooter'
 import { SiteHeader } from '@/components/layout/SiteHeader'
-import { StickyCtaBar } from '@/components/layout/StickyCtaBar'
-import { WhatsAppFab } from '@/components/layout/WhatsAppFab'
+import { ContactDock } from '@/components/layout/ContactDock'
 import { BlueprintCursor } from '@/components/motion/BlueprintCursor'
 import { SmoothScroll } from '@/components/motion/SmoothScroll'
 
@@ -18,8 +17,7 @@ export function PageShell({ children }: { children: ReactNode }) {
           {children}
         </main>
         <SiteFooter />
-        <StickyCtaBar />
-        <WhatsAppFab />
+        <ContactDock />
       </div>
     </SmoothScroll>
   )

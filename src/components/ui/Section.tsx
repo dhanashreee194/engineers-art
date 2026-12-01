@@ -6,9 +6,9 @@ export type SectionTone = 'light' | 'muted' | 'navy' | 'charcoal'
 const toneClass: Record<SectionTone, string> = {
   light: 'bg-page text-secondary',
   muted: 'bg-muted text-secondary',
-  /* Soft paper bands (was dark wine/ink) */
-  navy: 'bg-white text-secondary blueprint-grid border-y border-border',
-  charcoal: 'bg-page text-secondary',
+  /* Black bands for premium contrast; inverse text is white */
+  navy: 'bg-ink text-on-maroon/80 blueprint-grid-dark',
+  charcoal: 'bg-ink text-on-maroon/80',
 }
 
 export type SectionProps = HTMLAttributes<HTMLElement> & {

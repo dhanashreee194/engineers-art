@@ -1,6 +1,5 @@
 export { HorizontalSpaces } from '@/components/sections/HorizontalSpaces'
-export { RoomTicker } from '@/components/sections/RoomTicker'
-export { SketchToRoom } from '@/components/sections/SketchToRoom'
+export { BrandHero } from '@/components/sections/BrandHero'
 export { TrustBar } from '@/components/sections/TrustBar'
 export { Speciality } from '@/components/sections/Speciality'
 export { FeaturedProducts } from '@/components/sections/FeaturedProducts'
