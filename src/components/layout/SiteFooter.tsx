@@ -1,5 +1,6 @@
 import { Link } from '@/components/ui/Link'
 import { Container } from '@/components/ui/Container'
+import { SocialLinks } from '@/components/layout/SocialLinks'
 import { site } from '@/content/site'
 
 const company = [
@@ -37,6 +38,7 @@ export function SiteFooter() {
           <p className="text-sm leading-relaxed text-on-maroon/75">
             {site.descriptor} from {site.city}. {site.tagline}
           </p>
+          <SocialLinks />
         </div>
 
         <FooterCol title="Company" links={company} />

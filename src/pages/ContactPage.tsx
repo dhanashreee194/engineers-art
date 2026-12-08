@@ -7,6 +7,7 @@ import { QuoteForm } from '@/components/forms/QuoteForm'
 import { FadeIn } from '@/components/motion/Reveal'
 import { JsonLd } from '@/components/seo/JsonLd'
 import { faqSchema } from '@/components/seo/schema'
+import { SocialLinks } from '@/components/layout/SocialLinks'
 import { contactPage } from '@/content/pages'
 import { site } from '@/content/site'
 import { useSearchParams } from 'react-router-dom'
@@ -105,6 +106,7 @@ export function ContactPage() {
                 </a>
               </li>
             </ul>
+            <SocialLinks tone="light" className="pt-2" />
             <div className="flex flex-wrap gap-3">
               <a
                 href={`https://wa.me/${site.whatsapp}?text=${encodeURIComponent('Hi Artistic Engineers, I would like to enquire about smart furniture / interiors.')}`}

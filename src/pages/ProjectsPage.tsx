@@ -4,6 +4,7 @@ import { Heading } from '@/components/ui/Heading'
 import { Media } from '@/components/ui/Media'
 import { Section } from '@/components/ui/Section'
 import { Text } from '@/components/ui/Text'
+import { BeforeAfter } from '@/components/ui/BeforeAfter'
 import { ContactBand } from '@/components/sections/ContactBand'
 import { FadeIn, Stagger, StaggerItem } from '@/components/motion/Reveal'
 import { projectsPage } from '@/content/pages'
@@ -46,23 +47,32 @@ export function ProjectsPage() {
       </Section>
 
       <Section tone="muted">
-        <div className="grid gap-8 lg:grid-cols-12">
-          <FadeIn className="lg:col-span-5">
-            <Heading level={2}>Every project, documented</Heading>
-            <Text className="mt-4">
-              Each project in the gallery will show the following, with a
-              before &amp; after slider so the transformation is clear at a glance.
-            </Text>
-          </FadeIn>
-          <FadeIn className="lg:col-span-7" delay={0.06}>
-            <ul className="grid gap-3 text-secondary sm:grid-cols-2">
-              {projectsPage.detailsShown.map((item) => (
-                <li key={item} className="border-t border-border pt-3">
-                  {item}
-                </li>
-              ))}
-            </ul>
-          </FadeIn>
+        <Heading level={2} eyebrow="Completed work">
+          Real Spaces. Real Transformations.
+        </Heading>
+        <Text className="mt-4 max-w-3xl">
+          Drag the slider on each project to compare the existing space with the
+          completed look. Client-site photography will replace these gallery
+          images as it is supplied.
+        </Text>
+        <div className="mt-10 grid gap-10 lg:grid-cols-2">
+          {projectsPage.items.map((project) => (
+            <article key={project.name} className="min-w-0">
+              <BeforeAfter
+                before={project.before}
+                after={project.after}
+                beforeAlt={`${project.name} before`}
+                afterAlt={`${project.name} after`}
+              />
+              <h3 className="mt-4 font-display text-xl font-semibold text-primary">
+                {project.name}
+              </h3>
+              <p className="mt-1 text-sm text-subtle">
+                {project.location} · {project.type}
+              </p>
+              <Text className="mt-3">{project.description}</Text>
+            </article>
+          ))}
         </div>
       </Section>
       <ContactBand />

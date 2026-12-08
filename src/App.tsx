@@ -6,30 +6,16 @@ import { PageShell } from '@/components/layout/PageShell'
 import { RouteSeo } from '@/components/seo/RouteSeo'
 import { ScrollToTop } from '@/components/seo/ScrollToTop'
 import { HomePage } from '@/pages/HomePage'
+import { AboutPage } from '@/pages/AboutPage'
+import { ProductsPage, ProductDetailPage } from '@/pages/ProductsPage'
+import { ServicesPage } from '@/pages/ServicesPage'
+import { ProjectsPage } from '@/pages/ProjectsPage'
+import { WhyChooseUsPage } from '@/pages/WhyChooseUsPage'
+import { AdminPage } from '@/pages/AdminPage'
+import { ContactPage } from '@/pages/ContactPage'
 
 const DesignSystemPage = lazy(() =>
   import('@/pages/DesignSystemPage').then((m) => ({ default: m.DesignSystemPage })),
-)
-const ContactPage = lazy(() =>
-  import('@/pages/ContactPage').then((m) => ({ default: m.ContactPage })),
-)
-const AboutPage = lazy(() =>
-  import('@/pages/AboutPage').then((m) => ({ default: m.AboutPage })),
-)
-const ProductsPage = lazy(() =>
-  import('@/pages/ProductsPage').then((m) => ({ default: m.ProductsPage })),
-)
-const ProductDetailPage = lazy(() =>
-  import('@/pages/ProductsPage').then((m) => ({ default: m.ProductDetailPage })),
-)
-const ServicesPage = lazy(() =>
-  import('@/pages/ServicesPage').then((m) => ({ default: m.ServicesPage })),
-)
-const ProjectsPage = lazy(() =>
-  import('@/pages/ProjectsPage').then((m) => ({ default: m.ProjectsPage })),
-)
-const WhyChooseUsPage = lazy(() =>
-  import('@/pages/WhyChooseUsPage').then((m) => ({ default: m.WhyChooseUsPage })),
 )
 const PrivacyPolicyPage = lazy(() => import('@/pages/routes/PrivacyPolicyPage'))
 const DisclaimerPage = lazy(() => import('@/pages/routes/DisclaimerPage'))
@@ -79,62 +65,14 @@ export default function App() {
                   </Lazy>
                 }
               />
-              <Route
-                path="/about"
-                element={
-                  <Lazy>
-                    <AboutPage />
-                  </Lazy>
-                }
-              />
-              <Route
-                path="/products"
-                element={
-                  <Lazy>
-                    <ProductsPage />
-                  </Lazy>
-                }
-              />
-              <Route
-                path="/products/:slug"
-                element={
-                  <Lazy>
-                    <ProductDetailPage />
-                  </Lazy>
-                }
-              />
-              <Route
-                path="/services"
-                element={
-                  <Lazy>
-                    <ServicesPage />
-                  </Lazy>
-                }
-              />
-              <Route
-                path="/projects"
-                element={
-                  <Lazy>
-                    <ProjectsPage />
-                  </Lazy>
-                }
-              />
-              <Route
-                path="/why-choose-us"
-                element={
-                  <Lazy>
-                    <WhyChooseUsPage />
-                  </Lazy>
-                }
-              />
-              <Route
-                path="/contact"
-                element={
-                  <Lazy>
-                    <ContactPage />
-                  </Lazy>
-                }
-              />
+              <Route path="/about" element={<AboutPage />} />
+              <Route path="/products" element={<ProductsPage />} />
+              <Route path="/products/:slug" element={<ProductDetailPage />} />
+              <Route path="/services" element={<ServicesPage />} />
+              <Route path="/projects" element={<ProjectsPage />} />
+              <Route path="/why-choose-us" element={<WhyChooseUsPage />} />
+              <Route path="/admin" element={<AdminPage />} />
+              <Route path="/contact" element={<ContactPage />} />
               {/* Legacy URLs from the previous positioning */}
               <Route path="/capabilities" element={<Navigate to="/services" replace />} />
               <Route path="/capabilities/:slug" element={<Navigate to="/services" replace />} />

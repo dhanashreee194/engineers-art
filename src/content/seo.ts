@@ -19,9 +19,9 @@ export const defaultOgImage = `${SITE_URL}/images/hero-bedroom.jpg`
  */
 export const pageSeo: Record<string, PageSeo> = {
   '/': {
-    title: 'Smart Furniture Manufacturer in Nashik | Artistic Engineers',
+    title: 'Folding Furniture & Multipurpose Furniture in Nashik | Artistic Engineers',
     description:
-      'Artistic Engineers creates smart interiors for smart people — space-saving and folding furniture, interior design, exterior solutions and home renovation in Nashik. Get a free consultation.',
+      'Artistic Engineers creates smart interiors for smart people — folding furniture, multipurpose furniture, space-saving storage, interiors and home renovation in Nashik.',
     path: '/',
   },
   '/about': {
@@ -70,6 +70,12 @@ export const pageSeo: Record<string, PageSeo> = {
     description: 'Website content and service representation disclaimer.',
     path: '/disclaimer',
   },
+  '/admin': {
+    title: 'Admin | Artistic Engineers',
+    description: 'Content management for Artistic Engineers is not public.',
+    path: '/admin',
+    noindex: true,
+  },
   '/design-system': {
     title: 'Design System | Artistic Engineers',
     description: 'Internal design system gallery for the Artistic Engineers website.',
@@ -82,10 +88,14 @@ export function resolvePageSeo(pathname: string): PageSeo {
   if (pageSeo[pathname]) return pageSeo[pathname]
 
   if (pathname.startsWith('/products/')) {
+    const slug = pathname.replace('/products/', '')
+    const label = slug
+      .split('-')
+      .map((part) => part.charAt(0).toUpperCase() + part.slice(1))
+      .join(' ')
     return {
-      title: 'Smart Furniture Product | Artistic Engineers, Nashik',
-      description:
-        'Smart, space-saving furniture from Artistic Engineers. Enquire for price, sizes, finish and colour options.',
+      title: `${label} | Folding & Multipurpose Furniture, Nashik`,
+      description: `${label} from Artistic Engineers — folding furniture and multipurpose furniture made in Nashik. Enquire for size, finish and colour.`,
       path: pathname,
       type: 'product',
     }

@@ -13,10 +13,7 @@ export function organizationSchema() {
     foundingDate: String(site.established),
     slogan: site.tagline,
     logo: `${SITE_URL}/images/brand/logo-light.png`,
-    sameAs: [
-      'https://www.facebook.com/ArtisticEngineers',
-      'https://www.youtube.com/@artisticengineers5659',
-    ],
+    sameAs: site.socials.map((item) => item.href),
   }
 }
 

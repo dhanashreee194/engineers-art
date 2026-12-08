@@ -98,6 +98,12 @@ export function ProductDetailPage() {
                 ))}
               </div>
             ) : null}
+            <div className="flex aspect-video items-center justify-center rounded-md border border-dashed border-border bg-muted p-6 text-center">
+              <p className="max-w-sm text-sm text-secondary">
+                A short product video showing how this piece opens, folds and
+                stores will sit here as soon as the clip is supplied.
+              </p>
+            </div>
           </div>
 
           <div className="lg:col-span-5">
@@ -135,21 +141,15 @@ export function ProductDetailPage() {
             <dl className="mt-8 grid gap-4 text-sm sm:grid-cols-3">
               <div>
                 <dt className="font-medium text-primary">Dimensions</dt>
-                <dd className="mt-1 text-secondary">
-                  {product.dimensions ?? 'On enquiry'}
-                </dd>
+                <dd className="mt-1 text-secondary">{product.dimensions}</dd>
               </div>
               <div>
                 <dt className="font-medium text-primary">Material &amp; finish</dt>
-                <dd className="mt-1 text-secondary">
-                  {product.material ?? 'On enquiry'}
-                </dd>
+                <dd className="mt-1 text-secondary">{product.material}</dd>
               </div>
               <div>
                 <dt className="font-medium text-primary">Colours</dt>
-                <dd className="mt-1 text-secondary">
-                  {product.colours?.join(', ') ?? 'On enquiry'}
-                </dd>
+                <dd className="mt-1 text-secondary">{product.colours.join(', ')}</dd>
               </div>
             </dl>
 

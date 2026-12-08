@@ -34,6 +34,20 @@ export const site = {
   logoLight: assetUrl('images/brand/logo-light.png'),
   /** Logo from the live main branch — dark footer */
   logoDark: assetUrl('images/brand/logo-dark.png'),
+  socials: [
+    {
+      label: 'Instagram' as const,
+      href: 'https://www.instagram.com/artisticengineers/',
+    },
+    {
+      label: 'Facebook' as const,
+      href: 'https://www.facebook.com/ArtisticEngineers',
+    },
+    {
+      label: 'YouTube' as const,
+      href: 'https://www.youtube.com/@artisticengineers5659',
+    },
+  ],
 } as const
 
 /**

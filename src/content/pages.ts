@@ -120,6 +120,80 @@ export const projectsPage = {
     'Short Project Description',
     'Video (if available)',
   ],
+  items: [
+    {
+      name: 'Complete Home Interior',
+      location: 'Nashik',
+      type: 'Interior',
+      description:
+        'A full-home interior planned for daily living — living room, kitchen and bedrooms working as one organised space.',
+      before: assetUrl('images/brief/renovation.jpg'),
+      after: assetUrl('images/brief/interior.jpg'),
+    },
+    {
+      name: 'Modular Kitchen',
+      location: 'Nashik',
+      type: 'Interior',
+      description:
+        'A modular kitchen laid out for storage, cooking and a clean, easy-to-maintain finish.',
+      before: assetUrl('images/brief/living.jpg'),
+      after: assetUrl('images/brief/kitchen.jpg'),
+    },
+    {
+      name: 'Living Room',
+      location: 'Nashik',
+      type: 'Interior',
+      description:
+        'A living room with space-saving furniture, hidden storage and a layout that feels open.',
+      before: assetUrl('images/brief/office.jpg'),
+      after: assetUrl('images/brief/living.jpg'),
+    },
+    {
+      name: 'Bedroom & Wardrobe',
+      location: 'Nashik',
+      type: 'Interior',
+      description:
+        'A calm bedroom with wardrobe storage planned around the room, not against it.',
+      before: assetUrl('images/brief/side-table-dressing.jpg'),
+      after: assetUrl('images/brief/bedroom.jpg'),
+    },
+    {
+      name: 'Office Interior',
+      location: 'Nashik',
+      type: 'Interior',
+      description:
+        'A compact office interior with desks, storage and a layout that supports focused work.',
+      before: assetUrl('images/brief/wall-desk.jpg'),
+      after: assetUrl('images/brief/office.jpg'),
+    },
+    {
+      name: 'Smart Furniture Installation',
+      location: 'Nashik',
+      type: 'Smart Furniture',
+      description:
+        'Folding and multifunctional furniture installed to free floor space without losing a proper work surface.',
+      before: assetUrl('images/brief/folding-study-table.jpg'),
+      after: assetUrl('images/brief/smart-furniture.jpg'),
+    },
+    {
+      name: 'Exterior Project',
+      location: 'Nashik',
+      type: 'Exterior',
+      description:
+        'Exterior work that improves the look and usefulness of the property from the street and the sit-out.',
+      before: assetUrl('images/brief/exterior.jpg'),
+      after: assetUrl('images/brief/exterior-house.jpg'),
+    },
+    {
+      name: 'Home Renovation',
+      location: 'Nashik',
+      type: 'Renovation',
+      description:
+        'A renovation that updates an existing kitchen and living area for better usability, light and finish.',
+      before: assetUrl('images/brief/kitchen.jpg'),
+      after: assetUrl('images/brief/renovation.jpg'),
+    },
+  ],
 } as const
 
 export const whyChoosePage = {

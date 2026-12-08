@@ -86,7 +86,7 @@ export const speciality = {
 } as const
 
 export const featuredProductsSection = {
-  eyebrow: 'Featured products',
+  eyebrow: 'Folding furniture · Multipurpose furniture',
   title: 'More Utility. Less Space. Smarter Living.',
   cta: { label: 'View All Products', href: '/products' },
 } as const
