@@ -30,10 +30,10 @@ export const site = {
     '1, Kothari Plaza, Near Bali Maharaj Mandir, Mumbai Agra Highway, Panchavati, Nashik-422003, Maharashtra (India)',
   established: 2018,
   city: 'Nashik',
-  /** Gold lockup (mark + name) for light backgrounds */
-  logoHeader: assetUrl('images/brand/logo-gold-name.png'),
-  /** Gold lockup (mark + name + tagline) for black backgrounds */
-  logoFooter: assetUrl('images/brand/logo-gold-full.png'),
+  /** Logo from the live main branch — light header */
+  logoLight: assetUrl('images/brand/logo-light.png'),
+  /** Logo from the live main branch — dark footer */
+  logoDark: assetUrl('images/brand/logo-dark.png'),
 } as const
 
 /**

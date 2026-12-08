@@ -19,22 +19,27 @@ export function SiteHeader() {
   const [open, setOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
   const { pathname } = useLocation()
+  const cinematicHome = pathname === '/'
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 24)
+    const onScroll = () => setScrolled(window.scrollY > 40)
     onScroll()
     window.addEventListener('scroll', onScroll, { passive: true })
     return () => window.removeEventListener('scroll', onScroll)
   }, [])
 
-  // Close the mobile menu on navigation.
   useEffect(() => setOpen(false), [pathname])
+
+  const overHero = cinematicHome && !scrolled && !open
 
   return (
     <header
       className={cn(
-        'sticky top-0 z-50 bg-white/95 backdrop-blur-[12px] transition-shadow duration-300',
-        scrolled ? 'shadow-md' : 'border-b border-border',
+        'z-50 transition-colors duration-300',
+        cinematicHome ? 'fixed inset-x-0 top-0' : 'sticky top-0',
+        overHero
+          ? 'border-b border-border/40 bg-page/70 backdrop-blur-[12px]'
+          : 'border-b border-border/80 bg-page/90 backdrop-blur-[12px]',
       )}
     >
       <Container className="flex h-[4.5rem] items-center justify-between gap-4 lg:h-20">
@@ -44,11 +49,11 @@ export function SiteHeader() {
           aria-label={site.name}
         >
           <img
-            src={site.logoHeader}
+            src={site.logoLight}
             alt={site.name}
-            width={325}
-            height={102}
-            className="h-12 w-auto object-contain md:h-14"
+            width={220}
+            height={100}
+            className="h-14 w-auto object-contain md:h-16"
             decoding="async"
           />
         </NavLink>
@@ -96,7 +101,7 @@ export function SiteHeader() {
       </Container>
 
       {open ? (
-        <div id="mobile-nav" className="border-t border-border bg-white xl:hidden">
+        <div id="mobile-nav" className="border-t border-border bg-page xl:hidden">
           <Container className="flex flex-col gap-1 py-4">
             {nav.map((item) => (
               <NavLink
