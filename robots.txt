@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Disallow: /design-system
+Disallow: /admin
+
+Sitemap: https://dhanashreee194.github.io/engineers-art/sitemap.xml
