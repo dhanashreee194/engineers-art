@@ -33,11 +33,11 @@ export function ProjectsPage() {
         <Heading level={2} eyebrow="Project gallery">
           Explore by category
         </Heading>
-        <Stagger className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <Stagger className="mt-10 grid grid-cols-1 items-start gap-x-5 gap-y-8 sm:grid-cols-2 lg:grid-cols-4">
           {projectsPage.categories.map((cat) => (
-            <StaggerItem key={cat.title}>
-              <Media src={cat.image} alt={cat.title} aspect="4/3" />
-              <h3 className="mt-3 font-display text-lg font-semibold text-primary">
+            <StaggerItem key={cat.title} className="min-w-0">
+              <Media src={cat.image} alt={cat.title} aspect="4/3" className="w-full" />
+              <h3 className="mt-3 font-display text-lg font-semibold text-balance text-primary">
                 {cat.title}
               </h3>
             </StaggerItem>

@@ -10,7 +10,7 @@ import { SmoothScroll } from '@/components/motion/SmoothScroll'
 export function PageShell({ children }: { children: ReactNode }) {
   return (
     <SmoothScroll>
-      <div className="flex min-h-dvh flex-col bg-page">
+      <div className="flex min-h-dvh min-w-0 flex-col overflow-x-clip bg-page">
         <SkipLink />
         <BlueprintCursor />
         <SiteHeader />

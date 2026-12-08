@@ -171,7 +171,7 @@ export function QuoteForm({
       </FormField>
       {imageName ? <p className="text-xs text-subtle">{imageName}</p> : null}
 
-      <div className="absolute -left-[9999px] h-0 w-0 overflow-hidden" aria-hidden="true">
+      <div className="sr-only" aria-hidden="true">
         <label htmlFor="website">Website</label>
         <Input
           id="website"

@@ -125,7 +125,7 @@ export function HorizontalSpaces() {
     <section
       ref={ref}
       aria-labelledby="spaces-heading"
-      className="relative h-[320vh] bg-page"
+      className="relative h-[320vh] overflow-x-clip bg-page"
     >
       <div className="sticky top-0 flex h-dvh flex-col justify-center overflow-hidden max-md:pb-20">
         <div className="container-ae shrink-0 pb-6 pt-24 md:pt-10">

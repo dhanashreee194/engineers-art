@@ -35,14 +35,14 @@ export function SiteHeader() {
   return (
     <header
       className={cn(
-        'z-50 transition-colors duration-300',
+        'z-50 overflow-x-clip transition-colors duration-300',
         cinematicHome ? 'fixed inset-x-0 top-0' : 'sticky top-0',
         overHero
           ? 'border-b border-border/40 bg-page/70 backdrop-blur-[12px]'
           : 'border-b border-border/80 bg-page/90 backdrop-blur-[12px]',
       )}
     >
-      <Container className="flex h-[4.5rem] items-center justify-between gap-4 lg:h-20">
+      <Container className="flex h-16 min-w-0 items-center justify-between gap-2 lg:h-[4.5rem]">
         <NavLink
           to="/"
           className="inline-flex shrink-0 items-center focus-visible:outline-focus"
@@ -53,19 +53,19 @@ export function SiteHeader() {
             alt={site.name}
             width={220}
             height={100}
-            className="h-14 w-auto object-contain md:h-16"
+            className="h-11 w-auto object-contain md:h-12"
             decoding="async"
           />
         </NavLink>
 
-        <nav aria-label="Primary" className="hidden items-center gap-1 xl:flex">
+        <nav aria-label="Primary" className="hidden min-w-0 items-center xl:flex">
           {nav.map((item) => (
             <NavLink
               key={item.to}
               to={item.to}
               className={({ isActive }) =>
                 cn(
-                  'rounded-md px-2.5 py-2 text-sm font-medium transition-colors',
+                  'whitespace-nowrap rounded-md px-1.5 py-2 text-[13px] font-medium transition-colors xl:px-2',
                   isActive ? 'text-ink' : 'text-secondary hover:text-ink',
                 )
               }
@@ -75,15 +75,19 @@ export function SiteHeader() {
           ))}
         </nav>
 
-        <div className="hidden items-center gap-2 md:flex">
+        <div className="hidden shrink-0 items-center gap-1.5 xl:flex">
           <a
             href={`tel:${site.phones[0].tel}`}
-            className="inline-flex h-11 items-center gap-2 rounded-md px-3 text-sm font-medium text-ink hover:bg-muted focus-visible:outline-focus"
+            className="inline-flex h-10 items-center gap-2 whitespace-nowrap rounded-md px-2 text-[13px] font-medium text-ink hover:bg-muted focus-visible:outline-focus"
           >
             <Phone className="size-4" aria-hidden />
             Call Now
           </a>
-          <ButtonLink to="/contact?intent=enquiry" size="sm">
+          <ButtonLink
+            to="/contact?intent=enquiry"
+            size="sm"
+            className="whitespace-nowrap px-3 text-[13px]"
+          >
             Get Free Consultation
           </ButtonLink>
         </div>
