@@ -134,7 +134,7 @@ export function ProductDetailPage() {
               <div>
                 <dt className="font-medium text-primary">Dimensions</dt>
                 <dd className="mt-1 text-secondary">
-                  {product.dimensions ?? 'Share your space — we will advise'}
+                  {product.dimensions ?? 'On enquiry'}
                 </dd>
               </div>
               <div>

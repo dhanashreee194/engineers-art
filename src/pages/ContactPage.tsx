@@ -10,7 +10,7 @@ import { faqSchema } from '@/components/seo/schema'
 import { contactPage } from '@/content/pages'
 import { site } from '@/content/site'
 import { useSearchParams } from 'react-router-dom'
-import type { QuoteFormValues } from '@/lib/schemas/quote'
+import { requirementSchema, type QuoteFormValues } from '@/lib/schemas/quote'
 
 const intents: QuoteFormValues['intent'][] = [
   'quote',
@@ -29,6 +29,8 @@ export function ContactPage() {
   const defaultIntent = intents.includes(raw as QuoteFormValues['intent'])
     ? (raw as QuoteFormValues['intent'])
     : 'enquiry'
+  const parsedRequirement = requirementSchema.safeParse(params.get('category'))
+  const defaultRequirement = parsedRequirement.success ? parsedRequirement.data : ''
 
   return (
     <>
@@ -55,7 +57,10 @@ export function ContactPage() {
             <Heading level={2}>{contactPage.form.title}</Heading>
             <Text className="mt-3">{contactPage.form.description}</Text>
             <div className="mt-6">
-              <QuoteForm defaultIntent={defaultIntent} />
+              <QuoteForm
+                defaultIntent={defaultIntent}
+                defaultRequirement={defaultRequirement}
+              />
             </div>
           </div>
           <div className="space-y-6 rounded-md border border-border bg-muted p-6">

@@ -87,14 +87,14 @@ export const speciality = {
 
 export const featuredProductsSection = {
   eyebrow: 'Featured products',
-  title: 'More utility. Less space. Smarter living.',
+  title: 'More Utility. Less Space. Smarter Living.',
   cta: { label: 'View All Products', href: '/products' },
 } as const
 
 /** Reused by the Why Choose Us page (see WhyUs section). */
 export const whyUs = {
   eyebrow: 'Why us',
-  title: 'More than furniture. We create intelligent solutions.',
+  title: 'More Than Furniture. We Create Intelligent Solutions.',
   description:
     'Choosing the right furniture and interior partner makes all the difference. At ARTISTIC ENGINEERS, we focus on combining aesthetics, functionality and smart space utilization.',
   items: [
@@ -135,7 +135,7 @@ export const whyUs = {
 /** Project categories shown on the home page and the Projects page. */
 export const featuredProjects = {
   eyebrow: 'Our projects',
-  title: 'Real spaces. Real transformations.',
+  title: 'Real Spaces. Real Transformations.',
   description:
     'Every project reflects our commitment to intelligent design, quality workmanship and customer satisfaction.',
   items: [
