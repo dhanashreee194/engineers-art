@@ -1,4 +1,4 @@
-import { media, site } from '@/content/site'
+import { assetUrl, media, site } from '@/content/site'
 
 export const homeHero = {
   eyebrow: `${site.descriptor} · ${site.city}`,
@@ -39,28 +39,28 @@ export const whatWeDo = {
     {
       title: 'Smart Furniture',
       body: 'Intelligent, folding, multifunctional and space-saving furniture.',
-      image: media.living,
+      image: assetUrl('images/brief/smart-furniture.jpg'),
       href: '/products',
       code: '01',
     },
     {
       title: 'Interior Solutions',
       body: 'Beautiful and functional interiors for homes and offices.',
-      image: media.bedroom,
+      image: assetUrl('images/brief/interior.jpg'),
       href: '/services',
       code: '02',
     },
     {
       title: 'Exterior Solutions',
       body: 'Enhancing the appearance and functionality of spaces.',
-      image: media.exterior,
+      image: assetUrl('images/brief/exterior.jpg'),
       href: '/services',
       code: '03',
     },
     {
       title: 'Renovation Solutions',
       body: 'Transforming existing spaces into better living environments.',
-      image: media.interior,
+      image: assetUrl('images/brief/renovation.jpg'),
       href: '/services',
       code: '04',
     },
@@ -79,8 +79,8 @@ export const speciality = {
     'Practical Functionality',
   ],
   image: {
-    src: media.about,
-    alt: 'Smart furniture designed to make every inch of a room count',
+    src: assetUrl('images/brief/hidden-storage.jpg'),
+    alt: 'Hidden storage furniture with a fold-down panel',
   },
   cta: { label: 'View Smart Furniture', href: '/products' },
 } as const
@@ -101,32 +101,32 @@ export const whyUs = {
     {
       title: 'Smart Space Utilization',
       body: 'We create solutions that help you make the most of every available space.',
-      image: media.living,
+      image: assetUrl('images/brief/interior.jpg'),
     },
     {
       title: 'Multifunctional Furniture',
       body: 'One product. Multiple uses. More value for your space.',
-      image: media.interior,
+      image: assetUrl('images/brief/centre-table.jpg'),
     },
     {
       title: 'Innovative Designs',
       body: 'Practical designs that combine creativity with everyday functionality.',
-      image: media.bedroom,
+      image: assetUrl('images/brief/wall-desk.jpg'),
     },
     {
       title: 'Hidden Storage Solutions',
       body: 'Smart storage ideas that help maintain clean and organized spaces.',
-      image: media.about,
+      image: assetUrl('images/brief/hidden-storage.jpg'),
     },
     {
       title: 'Customized Solutions',
       body: 'Solutions designed around your specific space and requirements.',
-      image: media.workshop,
+      image: assetUrl('images/brief/side-table-dressing.jpg'),
     },
     {
       title: 'Quality & Commitment',
       body: 'We focus on quality workmanship, practical execution and customer satisfaction.',
-      image: media.quality,
+      image: assetUrl('images/brief/shoe-rack.jpg'),
     },
   ],
   cta: { label: 'Get Free Consultation', href: '/contact?intent=enquiry' },
@@ -139,12 +139,12 @@ export const featuredProjects = {
   description:
     'Every project reflects our commitment to intelligent design, quality workmanship and customer satisfaction.',
   items: [
-    { slug: 'living-room', title: 'Living Room', image: media.living },
-    { slug: 'bedroom', title: 'Bedroom', image: media.bedroom },
-    { slug: 'modular-kitchen', title: 'Modular Kitchen', image: media.plant },
-    { slug: 'wardrobe', title: 'Wardrobe', image: media.bath },
-    { slug: 'office-interior', title: 'Office Interior', image: media.quality },
-    { slug: 'renovation-projects', title: 'Renovation Projects', image: media.interior },
+    { slug: 'living-room', title: 'Living Room', image: assetUrl('images/brief/living.jpg') },
+    { slug: 'bedroom', title: 'Bedroom', image: assetUrl('images/brief/bedroom.jpg') },
+    { slug: 'modular-kitchen', title: 'Modular Kitchen', image: assetUrl('images/brief/kitchen.jpg') },
+    { slug: 'wardrobe', title: 'Wardrobe', image: assetUrl('images/brief/wardrobe.jpg') },
+    { slug: 'office-interior', title: 'Office Interior', image: assetUrl('images/brief/office.jpg') },
+    { slug: 'renovation-projects', title: 'Renovation Projects', image: assetUrl('images/brief/renovation.jpg') },
   ],
   cta: { label: 'View All Projects', href: '/projects' },
 } as const

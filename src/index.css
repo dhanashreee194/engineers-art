@@ -121,6 +121,7 @@
 
   body {
     @apply m-0 bg-page font-sans text-body text-primary antialiased;
+    overflow-x: clip;
   }
 
   :focus-visible {

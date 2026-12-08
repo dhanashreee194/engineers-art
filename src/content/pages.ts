@@ -1,4 +1,4 @@
-import { media, site } from '@/content/site'
+import { assetUrl, media, site } from '@/content/site'
 
 export const aboutPage = {
   hero: {
@@ -66,25 +66,25 @@ export const servicesPage = {
         'Office Interiors',
         'Customized Furniture',
       ],
-      image: media.living,
+      image: assetUrl('images/brief/interior.jpg'),
     },
     {
       title: 'Exterior Solutions',
       body: "Enhance the appearance, functionality and overall appeal of your property's exterior with practical and aesthetically designed solutions.",
       list: [],
-      image: media.exterior,
+      image: assetUrl('images/brief/exterior.jpg'),
     },
     {
       title: 'Renovation Solutions',
       body: 'Give your existing space a fresh identity through intelligent planning, modern designs and functional upgrades. Our renovation solutions focus on improving usability, appearance and comfort.',
       list: [],
-      image: media.interior,
+      image: assetUrl('images/brief/renovation.jpg'),
     },
     {
       title: 'Smart Furniture Solutions',
       body: 'We design innovative folding, multifunctional and space-saving furniture that helps you make the most of every square foot.',
       list: [],
-      image: media.bedroom,
+      image: assetUrl('images/brief/smart-furniture.jpg'),
     },
   ],
   cta: {
@@ -102,14 +102,14 @@ export const projectsPage = {
       'Every project reflects our commitment to intelligent design, quality workmanship and customer satisfaction. Explore our completed residential and commercial projects and discover how ARTISTIC ENGINEERS transforms spaces into functional and beautiful environments.',
   },
   categories: [
-    { title: 'Complete Home Interiors', image: media.living },
-    { title: 'Modular Kitchens', image: media.plant },
-    { title: 'Living Room Designs', image: media.hero },
-    { title: 'Bedroom & Wardrobes', image: media.bedroom },
-    { title: 'Office Interiors', image: media.quality },
-    { title: 'Smart Furniture Installations', image: media.interior },
-    { title: 'Exterior Projects', image: media.exterior },
-    { title: 'Renovation Projects', image: media.workshop },
+    { title: 'Complete Home Interiors', image: assetUrl('images/brief/interior.jpg') },
+    { title: 'Modular Kitchens', image: assetUrl('images/brief/kitchen.jpg') },
+    { title: 'Living Room Designs', image: assetUrl('images/brief/living.jpg') },
+    { title: 'Bedroom & Wardrobes', image: assetUrl('images/brief/bedroom.jpg') },
+    { title: 'Office Interiors', image: assetUrl('images/brief/office.jpg') },
+    { title: 'Smart Furniture Installations', image: assetUrl('images/brief/folding-study-table.jpg') },
+    { title: 'Exterior Projects', image: assetUrl('images/brief/exterior-house.jpg') },
+    { title: 'Renovation Projects', image: assetUrl('images/brief/renovation.jpg') },
   ],
   detailsShown: [
     'Project Name',

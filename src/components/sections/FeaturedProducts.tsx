@@ -31,7 +31,7 @@ export function FeaturedProducts() {
               className="group block focus-visible:outline-focus"
             >
               <Media src={product.image} alt={product.name} aspect="4/3" />
-              <h3 className="mt-4 font-display text-lg font-semibold text-primary">
+              <h3 className="mt-4 font-display text-lg font-semibold text-balance text-primary">
                 {product.name}
               </h3>
               <span className="mt-1 inline-block text-sm font-medium text-primary underline-offset-4 group-hover:underline">

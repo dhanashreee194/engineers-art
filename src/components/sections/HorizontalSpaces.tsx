@@ -127,8 +127,8 @@ export function HorizontalSpaces() {
       aria-labelledby="spaces-heading"
       className="relative h-[320vh] bg-page"
     >
-      <div className="sticky top-0 flex h-dvh flex-col justify-center overflow-hidden">
-        <div className="container-ae shrink-0 pb-6 pt-10">
+      <div className="sticky top-0 flex h-dvh flex-col justify-center overflow-hidden max-md:pb-20">
+        <div className="container-ae shrink-0 pb-6 pt-24 md:pt-10">
           <div className="flex items-end justify-between gap-6">
             <div>
               <p className="text-xs font-medium uppercase tracking-[0.14em] text-steel">

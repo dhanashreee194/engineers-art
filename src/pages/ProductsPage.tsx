@@ -44,7 +44,7 @@ export function ProductsPage() {
                 <p className="mt-4 text-xs font-medium uppercase tracking-[0.14em] text-subtle">
                   {String(i + 1).padStart(2, '0')}
                 </p>
-                <h2 className="mt-1 font-display text-xl font-semibold text-primary">
+                <h2 className="mt-1 font-display text-xl font-semibold text-balance text-primary">
                   {product.name}
                 </h2>
                 <Text className="mt-2">{product.summary}</Text>
@@ -101,7 +101,9 @@ export function ProductDetailPage() {
           </div>
 
           <div className="lg:col-span-5">
-            <Heading level={1}>{product.name}</Heading>
+            <Heading level={1} className="text-balance">
+              {product.name}
+            </Heading>
             <Text className="mt-4">{product.summary}</Text>
 
             {product.highlights.length ? (
